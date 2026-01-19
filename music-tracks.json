@@ -1,0 +1,54 @@
+{
+  "tracks": [
+    {
+      "id": "electronic-beats",
+      "title": "Electronic Vibes",
+      "artist": "AlexGrohl",
+      "genre": "electronic",
+      "bpm": 128,
+      "duration": 180,
+      "url": "https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3",
+      "intensity": "high"
+    },
+    {
+      "id": "rock-energy",
+      "title": "Rock Power",
+      "artist": "Tubebackr",
+      "genre": "rock",
+      "bpm": 140,
+      "duration": 200,
+      "url": "https://cdn.pixabay.com/download/audio/2022/03/10/audio_c8c8a73467.mp3",
+      "intensity": "very-high"
+    },
+    {
+      "id": "hip-hop-rhythm",
+      "title": "Urban Beat",
+      "artist": "LiamMayer",
+      "genre": "hip-hop",
+      "bpm": 120,
+      "duration": 195,
+      "url": "https://cdn.pixabay.com/download/audio/2022/01/18/audio_d0a13f69d2.mp3",
+      "intensity": "medium"
+    },
+    {
+      "id": "synth-wave",
+      "title": "Neon Dreams",
+      "artist": "Pumpupthemind",
+      "genre": "synthwave",
+      "bpm": 135,
+      "duration": 210,
+      "url": "https://cdn.pixabay.com/download/audio/2022/03/15/audio_c0f1f73467.mp3",
+      "intensity": "high"
+    },
+    {
+      "id": "metal-fury",
+      "title": "Metal Storm",
+      "artist": "Rockot",
+      "genre": "metal",
+      "bpm": 160,
+      "duration": 180,
+      "url": "https://cdn.pixabay.com/download/audio/2022/01/26/audio_d8d8c73467.mp3",
+      "intensity": "very-high"
+    }
+  ]
+}
